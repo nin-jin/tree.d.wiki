@@ -71,6 +71,8 @@ user *
 	age 35
 ```
 
+---
+
 `{ "Nin Jin" : "Jin Nin" }`
 
 ```
@@ -78,6 +80,8 @@ mapping *
 	\Nin Jin
 		\Jin Nin	
 ```
+
+---
 
 `{ "Nin\nJin" : "Jin\nNin" }`
 
