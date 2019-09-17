@@ -1,1 +1,1 @@
-Welcome to the tree.d wiki!
+[Tree based languages]
