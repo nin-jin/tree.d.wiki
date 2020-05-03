@@ -32,7 +32,7 @@ special .is .any_of
 new_line .is .byte \0A
 indent .is .list_of .byte \09
 data_prefix .is .byte \5C
-space .is .list_of .byte \20
+space .is .byte \20
 ```
 
 # Vocabulary
