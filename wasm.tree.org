@@ -1,11 +1,11 @@
 # Example
 
 ```tree
-wasm.module
-	wasm.section
-		wasm.id wasm.type
-		wasm.name
-		wasm.payload
+.module
+	.section
+		.id .type
+		.name
+		.payload
 ```
 
 ```
