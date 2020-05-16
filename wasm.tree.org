@@ -1,0 +1,20 @@
+# Example
+
+```tree
+wasm.module
+	wasm.section
+		wasm.id wasm.type
+		wasm.name
+		wasm.payload
+```
+
+```
+00
+61
+73
+6d
+01
+00
+00
+00
+```
