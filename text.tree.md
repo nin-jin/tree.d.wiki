@@ -4,8 +4,10 @@ Representation of indented text.
 
 ```tree
 \first line
+indent
 	\second line with single indent
 	\third line with single indent
+	indent
 		\forth line with double indent
 ```
 
