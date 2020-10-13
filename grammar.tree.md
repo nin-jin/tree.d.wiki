@@ -69,6 +69,17 @@ indent .is .sequence
 	space
 ```
 
+## .set_of
+
+Onordered sequence of sub patterns. Example:
+
+```
+border_style .is .set_of
+	length
+	line_style
+	color
+```
+
 ## .optional
 
 Optional sub expression. Example:
