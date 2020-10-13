@@ -71,7 +71,7 @@ indent .is .sequence
 
 ## .set_of
 
-Onordered sequence of sub patterns. Example:
+Unordered sequence of sub patterns. Example:
 
 ```
 border_style .is .set_of
