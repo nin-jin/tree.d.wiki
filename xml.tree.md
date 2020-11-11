@@ -114,7 +114,7 @@ Subtree inside `--` struct node. Example:
 ## Document types
 
 ```tree
-! DOCTYPE svg
+! doctype svg
 	public \-//W3C//DTD SVG 1.1//EN
 	system \http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd
 ```
