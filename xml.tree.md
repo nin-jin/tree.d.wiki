@@ -78,10 +78,16 @@ iframe
 		query
 			id \5
 			author \jin
+    @ dataset % json *
+        author \jin
+        article \5
 ```
 
 ```xml
-<iframe data="/article?id=5&amp;author=jin"></iframe>
+<iframe
+    data="/article?id=5&amp;author=jin"
+    dataset="{\"author\": \"jin\", \"article\": \"5\"}"
+></iframe>
 ```
 
 ## Comments
