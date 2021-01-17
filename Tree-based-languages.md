@@ -1,6 +1,7 @@
 - [grammar.tree](grammar.tree)
 - [schema.tree](schema.tree)
 - [json.tree](json.tree)
+- [js.tree](js.tree)
 - [wasm.tree](wasm.tree)
 - [xml.tree](xml.tree)
 - [view.tree](https://github.com/eigenmethod/mol/tree/master/view#viewtree)
