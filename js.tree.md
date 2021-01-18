@@ -2,28 +2,28 @@
 
 # Number
 
-	.number \1.2
-	.number \NaN
-	.number \Infinity
+	1.2
+	NaN
+	Infinity
 
 # Boolean
 
-	.true
-	.false
+	true
+	false
 
 # Void
 
-	.null
-	.undefined
+	null
+	undefined
 
 # String
 
 	// "foo" `foo${bar}foo`
-	.string \foo
+	\foo
 	.template
-		.string \foo
+		\foo
 		bar
-		.string \foo
+		\foo
 
 	// /foo\n/mig
 	.regexp
@@ -37,15 +37,15 @@
 	// { a: 1, [ Symbol.iterate ]: 2 }
 	.object
 		pair
-			key .string \a
-			val .number 1
+			key \a
+			val 1
 		pair
 			key .chain
 				Symbol
-				.string \iterate
-			val .number 2
+				\iterate
+			val 2
 
-	// [ a, 2 ]
+	// [ 1, 2 ]
 	.array
 		1
 		2
@@ -78,7 +78,7 @@
 # Group
 
 	// ( 1 )
-	.expression .number \1
+	.group 1
 
 	// { debugger }
 	.scope .debugger
@@ -101,7 +101,7 @@
 		name \lol
 		param
 			foo
-			bar .number \123
+			bar 123
 		scope .debugger
 
 	// async function*() { debugger }
@@ -114,7 +114,7 @@
 	.function
 		async
 		arrow
-		scope .return .number 1
+		scope .return 1
 
 # Class
 
@@ -154,11 +154,13 @@
 
 # Call
 
-	// foo.bar( 1 )
+	// foo.bar( 1, 2 )
 	.chain
 		foo
 		.string \bar
-		.call .number \1
+		.call
+			1
+			2
 
 # Unary
 
@@ -169,10 +171,10 @@
 	.plus 1
 
 	// ~1
-	.bit.inverse .number 1
+	.bit.inverse 1
 
 	// !true
-	.not .true
+	.not true
 
 	// yield 1
 	.yield 1
@@ -186,7 +188,7 @@
 	// delete foo.bar
 	.delete
 		foo
-		.string \bar
+		\bar
 
 	// typeof foo
 	.typeof foo
