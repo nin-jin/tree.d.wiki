@@ -57,23 +57,24 @@
 
 	// foo = bar
 	.assign
-		set foo
+		to foo
 		from bar
 
 	// foo += bar
 	.assign
-		summ foo
+		mod \.summ
+		to foo
 		from bar
 
 	// [ foo ] = [ bar ]
 	.assign
-		set .array foo
+		to .array foo
 		from .array bar
 
 	// const foo
-	.assign const foo
-	.assign let foo
-	.assign var foo
+	.assign
+		def \const
+		to foo
 
 # Group
 
