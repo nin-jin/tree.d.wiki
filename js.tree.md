@@ -25,7 +25,7 @@
 		bar
 		\foo
 
-	// /foo\n/mig
+	// /foo\\n/mig
 	.regexp
 		source \foo\n
 		multiline
