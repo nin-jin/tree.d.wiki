@@ -207,11 +207,11 @@
 	.in
 	.instanceof
 	.sum
-	.sub
-	.mult
-	.div
-	.mod
-	.pow
+	.subtract
+	.multiply
+	.divide
+	.module
+	.powук
 	.lower
 	.lower.equal
 	.greater
