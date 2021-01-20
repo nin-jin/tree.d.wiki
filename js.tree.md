@@ -21,33 +21,33 @@
 
 	// "foo" `foo${bar}foo`
 	\foo
-	.template
+	``
 		\foo
 		bar
 		\foo
 
 	// /foo\\n/mig
-	.regexp
-		source \foo\n
-		multiline
-		ignoreCase
-		global
+	/./
+		.source \foo\n
+		.multiline
+		.ignoreCase
+		.global
 
 # Object
 
 	// { a: 1, [ Symbol.iterate ]: 2 }
-	.object
-		pair
-			key \a
-			val 1
-		pair
-			key .chain
+	{,}
+		:
+			\a
+			1
+		:
+			()
 				Symbol
-				\iterate
+				[] \iterate
 			val 2
 
 	// [ 1, 2 ]
-	.array
+	[,]
 		1
 		2
 
@@ -57,175 +57,168 @@
 	this
 
 	// foo = bar
-	.assign
-		to foo
-		from bar
+	=
+		foo
+		bar
 
 	// foo += bar
-	.assign
-		mod \.summ
-		to foo
-		from bar
+	+=
+		foo
+		bar
 
 	// [ foo ] = [ bar ]
-	.assign
-		to .array foo
-		from .array bar
+	=
+		[,] foo
+		[,] bar
 
 	// const foo
-	.assign
-		def \const
-		to foo
+	const foo
 
 # Group
 
 	// ( 1 )
-	.group 1
+	() 1
 
 	// { debugger }
-	.scope .debugger
+	{;} debugger
 
 # Label
 
 	// foo: debugger
-	.label foo .debugger
+	@: foo .debugger
 
 	// continue foo
-	.continue foo
+	continue foo
 
 	// break foo
-	.break foo
+	break foo
 
 # Funtion
 
 	// function lol( foo, bar = 123 ) { debugger }
-	.function
-		name \lol
-		param
+	function
+		\lol
+		(,)
 			foo
-			bar 123
-		scope .debugger
+			= bar 123
+		{;} debugger
 
 	// async function*() { debugger }
-	.function
-		async
-		generator
-		scope .debugger
+	async* {;} debugger
 
 	// async ()=> 1
-	.function
-		async
-		arrow
-		scope .return 1
+	async=> {;} return 1
 
 # Class
 
 	// class Foo extends Zag {
 	//   static bar() {}
-	//   get pup() {}
+	//   static get pup() {}
 	//   set kop( tip ) {}
 	// }
-	.class
-		name \Foo
+	class
+		\Foo
 		extends Zag
-		member
-			.function
-				static
-				name \bar
-			.function
-				get
-				name \pup
-			.function
-				set
-				name \kop
-				param tip
+		static function
+			\bar
+			(,)
+			{;}
+		static get function
+			\pup
+			(,)
+			{;}
+		set function
+			\kop
+			(,) tip
+			{;}
 
 # Condition
 
 	// foo ? bar : mig
-	.if.expression
-		when foo
-		then bar
-		else mig
+	?:
+		foo
+		bar
+		mig
 
 	// if( foo ){ bar }else{ mig }
-	.if.statement
-		when foo
-		then .scope bar
-		else .scope mig
+	if
+		() foo
+		{;} bar
+		{;} mig
 
 # Call
 
-	// foo.bar( 1, 2 )
-	.chain
+	// (foo['bar']( 1, 2 ))
+	()
 		foo
-		.string \bar
-		.call
+		\bar
+		(,)
 			1
 			2
 
 # Unary
 
 	// -1
-	.minus 1
+	- 1
 
 	// +1
-	.plus 1
+	+ 1
 
 	// ~1
-	.bit.inverse 1
+	~ 1
 
 	// !true
-	.not true
+	! true
 
 	// yield 1
-	.yield 1
+	yield 1
 
 	// yield* [1]
-	.yield.every .array 1
+	yield* [,] 1
 
 	// void 1
-	.void 1
+	void 1
 
 	// delete foo.bar
-	.delete
+	delete ()
 		foo
-		\bar
+		[,] \bar
 
 	// typeof foo
-	.typeof foo
+	typeof foo
 
-	// new Foo
-	.new Foo
+	// new Foo( 1, 2 )
+	new Foo (,)
+		1
+		2
 
 	// foo ++
-	.increment foo
+	@++ foo
 
 	// foo --
-	.decrement foo
+	@-- foo
 
 # Binary
 
-	.in
-	.instanceof
-	.sum
-	.subtract
-	.multiply
-	.divide
-	.module
-	.powук
-	.lower
-	.lower.equal
-	.greater
-	.greater.equal
-	.equal.weak
-	.equal.strong
-	.shift.left
-	.shift.right.signed
-	.shift.right.unsigned
-	.bit.and
-	.bit.or
-	.bit.xor
-	.and
-	.or
-	.last
+	in
+	instanceof
+	+
+	-
+	*
+	/
+	%
+	**
+	<
+	<=
+	>
+	>=
+	==
+	===
+	<<
+	>>
+	>>>
+	&
+	|
+	^
+	&&
+	||
