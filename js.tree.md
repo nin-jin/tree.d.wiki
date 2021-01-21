@@ -97,7 +97,7 @@
 
 	// function lol( foo, bar = 123 ) { debugger }
 	function
-		\lol
+		lol
 		(,)
 			foo
 			= bar 123
@@ -117,18 +117,18 @@
 	//   set kop( tip ) {}
 	// }
 	class
-		\Foo
+		Foo
 		extends Zag
 		static function
-			\bar
+			bar
 			(,)
 			{;}
 		static get function
-			\pup
+			pup
 			(,)
 			{;}
 		set function
-			\kop
+			kop
 			(,) tip
 			{;}
 
