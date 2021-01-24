@@ -4,13 +4,12 @@ Representation of indented text.
 
 ```tree
 line \first line
-block
+indent
 	line
 		\second line
 		\with single indent
 	line \third line with single indent
-	block
-		line \forth line with double indent
+	indent line \forth line with double indent
 ```
 
 ```txt
