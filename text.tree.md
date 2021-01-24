@@ -3,12 +3,14 @@ Representation of indented text.
 # Example
 
 ```tree
-\first line
-indent
-	\second line with single indent
-	\third line with single indent
-	indent
-		\forth line with double indent
+line \first line
+block
+	line
+		\second line
+		\with single indent
+	line \third line with single indent
+	block
+		line \forth line with double indent
 ```
 
 ```txt
