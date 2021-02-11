@@ -204,6 +204,10 @@
 
 ## Binary
 
+	+
+		1
+		2
+
 	in
 	instanceof
 	+
