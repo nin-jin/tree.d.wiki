@@ -44,13 +44,13 @@ space .byte \20
 Any byte:
 
 ```
-bool .is .byte
+bool .byte
 ```
 
 Or concrete byte if has hex-data inside:
 
 ```
-line_feed .is .byte \0A
+line_feed .byte \0A
 ```
 
 ## .sequence
@@ -58,7 +58,7 @@ line_feed .is .byte \0A
 Fixed sequence of sub patterns. Example:
 
 ```
-indent .is .sequence
+indent .sequence
 	space
 	space
 ```
@@ -68,7 +68,7 @@ indent .is .sequence
 Unordered sequence of sub patterns. Example:
 
 ```
-border_style .is .set_of
+border_style .set_of
 	length
 	line_style
 	color
@@ -79,7 +79,7 @@ border_style .is .set_of
 Optional sub expression. Example:
 
 ```
-new_line .is .sequence
+new_line .sequence
 	.optional carriage_return
 	line_feed
 ```
@@ -89,7 +89,7 @@ new_line .is .sequence
 One or more repetition of sub pattern. Example:
 
 ```
-word .is .list_of letter
+word .list_of letter
 ```
 
 ## .any_of
@@ -97,7 +97,7 @@ word .is .list_of letter
 Only one of sub patterns. Example:
 
 ```
-bool .is .any_of
+bool .any_of
 	true
 	false
 ```
@@ -107,7 +107,7 @@ bool .is .any_of
 Exclude sub patter from super pattern. Example:
 
 ```
-non_space .is .byte .except space
+non_space .byte .except space
 ```
 
 ## .with_delimiter
@@ -115,7 +115,7 @@ non_space .is .byte .except space
 Separates sibling patterns by delimiter. Example:
 
 ```
-classes .is .list_of
+classes .list_of
 	word
 	.with_delimiter space
 ```
