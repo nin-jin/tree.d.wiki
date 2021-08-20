@@ -70,19 +70,29 @@ maybe
 
 list
 	.about \One or more repetition of sub pattern. 
-	.example word .list_of letter
+	.example word .list letter
 	.name \.list
 	match
 
 any
+	.about \Only one of sub patterns.
+	.example bool .any
+		true
+		false
 	.name \.any
 	match
 
 except
+	.about \Exclude sub patter from super pattern.
+	.example non_space .byte .except space
 	.name \.except
 	match
 
 delimited
+	.about \Separates sibling patterns by delimiter.
+	.example classes .list
+		word
+		.delimited space
 	.name \.delimited
 	match
 
