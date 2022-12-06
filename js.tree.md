@@ -97,7 +97,7 @@
 	// break foo
 	break foo
 
-## Funtion
+## Funсtion
 
 	// function lol( foo, bar = 123 ) { debugger }
 	function
