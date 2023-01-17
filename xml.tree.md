@@ -80,7 +80,7 @@ iframe
 		query
 			id \5
 			author \jin
-	@ dataset % json *
+	@ data-config % json *
 		author \jin
 		article \5
 ```
@@ -88,7 +88,7 @@ iframe
 ```xml
 <iframe
     data="/article?id=5&amp;author=jin"
-    dataset="{&quot;author&quot;: &quot;jin&quot;, &quot;article&quot;: &quot;5&quot;}"
+    data-config="{&quot;author&quot;: &quot;jin&quot;, &quot;article&quot;: &quot;5&quot;}"
 ></iframe>
 ```
 
