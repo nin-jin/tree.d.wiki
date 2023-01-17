@@ -88,7 +88,7 @@ iframe
 ```xml
 <iframe
     data="/article?id=5&amp;author=jin"
-    dataset="{\"author\": \"jin\", \"article\": \"5\"}"
+    dataset="{&quot;author&quot;: &quot;jin&quot;, &quot;article&quot;: &quot;5&quot;}"
 ></iframe>
 ```
 
